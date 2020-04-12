@@ -19,7 +19,8 @@
 * Err on the side of too many comments rather than too few (easier to clean up later than decipher logic)
 * Pseudocode more complex logic / features before diving in
 * Single-purpose functions
-* Descrpitive function & variable names
+* Descriptive & unique function & variable names
+* Branch naming convention: [purpose (feature, fix, etc.)] **/** [feature-name] **/** [your-initials]
 * Descriptive commit messages
 * If struggling with an area, pair program 
 
