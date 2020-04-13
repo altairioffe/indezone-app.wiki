@@ -7,3 +7,7 @@
 5. do your changes.
 6. commit your changes
 7. `git push origin new_branch`
+
+### Branch Naming Conventions 
+**Branch naming convention:** [purpose (feature, fix, etc.)] / [feature-name] / [your-initials]
+> purpose/feature/initials
