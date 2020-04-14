@@ -1,0 +1,1 @@
+Best Practices to be followed during development
