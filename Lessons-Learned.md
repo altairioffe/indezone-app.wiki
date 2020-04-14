@@ -5,3 +5,4 @@
 - Communication is key to everything
 - Only merge **finished** features into master
 - Pair program more often, get familiar with both sides of the stack
+- `git clean -i` to remove files in working tree 
