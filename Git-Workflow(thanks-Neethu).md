@@ -12,4 +12,4 @@
 **Branch naming convention:** [purpose (feature, fix, etc.)] / [feature-name] / [your-initials]
 > purpose/feature/initials
 
-> **Tip** better to add individual files than ``git .``
+> **Tip** better to add individual files than ``git add .``
